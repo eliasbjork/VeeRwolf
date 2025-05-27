@@ -10,7 +10,7 @@ filesets:
 
   el2:
     files: [rtl/veer_el2_wrapper.sv : {file_type : systemVerilogSource}]
-    depend: ["=chipsalliance.org:cores:VeeR_EL2:1.4"]
+    depend: ["=eliasbjork:cores:VeeR_EL2:1.4"]
 
   core:
     files:

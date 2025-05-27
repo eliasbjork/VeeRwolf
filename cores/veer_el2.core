@@ -1,6 +1,6 @@
 CAPI=2:
 
-name : chipsalliance.org:cores:VeeR_EL2:1.4
+name : eliasbjork:cores:VeeR_EL2:1.4
 description : VeeR EL2 RISC-V Core
 
 filesets:
@@ -99,6 +99,6 @@ parameters:
 
 provider:
   name    : github
-  user    : chipsalliance
+  user    : eliasbjork
   repo    : Cores-VeeR-EL2
   version : 882027cc538bf7ef11c763d499877efdb5c827d8
