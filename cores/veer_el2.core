@@ -101,4 +101,4 @@ provider:
   name    : github
   user    : eliasbjork
   repo    : Cores-VeeR-EL2
-  version : 882027cc538bf7ef11c763d499877efdb5c827d8
+  version : c3a1f452a5850a4d025548a118ad359665526b58
